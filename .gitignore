@@ -1,0 +1,43 @@
+# Rust build artifacts
+/target/
+Cargo.lock
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.claude/
+
+# Test wallet files (IMPORTANT: Never commit private keys!)
+*wallet*.json
+test_*.json
+my_*.json
+wallet.json
+example_wallet.json
+audit_test_wallet.json
+workflow_*.json
+MY_WALLET_INFO.md
+*WALLET_INFO.md
+
+# Temporary and log files
+*.log
+*.tmp
+*.temp
+*.bak
+
+# OS specific
+Thumbs.db
+desktop.ini
